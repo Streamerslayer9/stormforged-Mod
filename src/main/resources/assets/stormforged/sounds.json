@@ -1,0 +1,123 @@
+{
+  "ember_cast": {
+    "sounds": [
+      "stormforged:ember_cast"
+    ],
+    "subtitle": "subtitles.stormforged.ember_cast"
+  },
+  "ember_impact": {
+    "sounds": [
+      "stormforged:ember_impact"
+    ],
+    "subtitle": "subtitles.stormforged.ember_impact"
+  },
+  "storm_cast": {
+    "sounds": [
+      "stormforged:storm_cast"
+    ],
+    "subtitle": "subtitles.stormforged.storm_cast"
+  },
+  "storm_zap": {
+    "sounds": [
+      "stormforged:storm_zap"
+    ],
+    "subtitle": "subtitles.stormforged.storm_zap"
+  },
+  "inferno_cast": {
+    "sounds": [
+      "stormforged:inferno_cast"
+    ],
+    "subtitle": "subtitles.stormforged.inferno_cast"
+  },
+  "mana_fail": {
+    "sounds": [
+      "stormforged:mana_fail"
+    ],
+    "subtitle": "subtitles.stormforged.mana_fail"
+  },
+  "altar_open": {
+    "sounds": [
+      "stormforged:altar_open"
+    ],
+    "subtitle": "subtitles.stormforged.altar_open"
+  },
+  "altar_recharge": {
+    "sounds": [
+      "stormforged:altar_recharge"
+    ],
+    "subtitle": "subtitles.stormforged.altar_recharge"
+  },
+  "set_awaken": {
+    "sounds": [
+      "stormforged:set_awaken"
+    ],
+    "subtitle": "subtitles.stormforged.set_awaken"
+  },
+  "set_fizzle": {
+    "sounds": [
+      "stormforged:set_fizzle"
+    ],
+    "subtitle": "subtitles.stormforged.set_fizzle"
+  },
+  "phoenix_rise": {
+    "sounds": [
+      "stormforged:phoenix_rise"
+    ],
+    "subtitle": "subtitles.stormforged.phoenix_rise"
+  },
+  "wisp_hurt": {
+    "sounds": [
+      "stormforged:wisp_hurt"
+    ],
+    "subtitle": "subtitles.stormforged.wisp_hurt"
+  },
+  "wisp_death": {
+    "sounds": [
+      "stormforged:wisp_death"
+    ],
+    "subtitle": "subtitles.stormforged.wisp_death"
+  },
+  "wisp_zap": {
+    "sounds": [
+      "stormforged:wisp_zap"
+    ],
+    "subtitle": "subtitles.stormforged.wisp_zap"
+  },
+  "perk_hover": {
+    "sounds": [
+      "stormforged:perk_hover"
+    ]
+  },
+  "perk_charge": {
+    "sounds": [
+      "stormforged:perk_charge"
+    ]
+  },
+  "perk_unlock": {
+    "sounds": [
+      "stormforged:perk_unlock"
+    ]
+  },
+  "perk_mastery": {
+    "sounds": [
+      "stormforged:perk_mastery"
+    ]
+  },
+  "perk_deny": {
+    "sounds": [
+      "stormforged:perk_deny"
+    ]
+  },
+  "perk_reset": {
+    "sounds": [
+      "stormforged:perk_reset"
+    ]
+  },
+  "wisp_ambient": {
+    "sounds": [
+      "stormforged:wisp_ambient_1",
+      "stormforged:wisp_ambient_2"
+    ],
+    "subtitle": "subtitles.stormforged.wisp_ambient"
+  }
+}

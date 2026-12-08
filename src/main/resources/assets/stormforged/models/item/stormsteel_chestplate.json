@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "stormforged:item/stormsteel_chestplate"
+  }
+}

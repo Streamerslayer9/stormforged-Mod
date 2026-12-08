@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="stormforged"
+version="1.0.0"
+displayName="Stormforged"
+logoFile="logo.png"
+authors="Stormforged"
+credits="Built with Claude"
+description='''
+Forge fire and lightning magic. Craft Stormsteel, wield three elemental staffs powered by a recharging mana bar, and wear the Stormforged armor set for powerful bonuses.
+'''
+
+[[dependencies.stormforged]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.stormforged]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
