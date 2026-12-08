@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "stormforged:ember_staff"
+    },
+    "title": {
+      "translate": "advancement.stormforged.ember_staff.title"
+    },
+    "description": {
+      "translate": "advancement.stormforged.ember_staff.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_it": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "stormforged:ember_staff"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "stormforged:root"
+}

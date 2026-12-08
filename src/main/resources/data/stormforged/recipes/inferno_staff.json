@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "IMI",
+    " R ",
+    " R "
+  ],
+  "key": {
+    "I": {
+      "item": "stormforged:stormsteel_ingot"
+    },
+    "M": {
+      "item": "minecraft:magma_block"
+    },
+    "R": {
+      "item": "minecraft:blaze_rod"
+    }
+  },
+  "result": {
+    "item": "stormforged:inferno_staff"
+  }
+}

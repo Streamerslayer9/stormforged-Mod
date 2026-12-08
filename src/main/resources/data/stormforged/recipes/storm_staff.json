@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ILI",
+    " T ",
+    " T "
+  ],
+  "key": {
+    "I": {
+      "item": "stormforged:stormsteel_ingot"
+    },
+    "L": {
+      "item": "minecraft:lightning_rod"
+    },
+    "T": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "stormforged:storm_staff"
+  }
+}

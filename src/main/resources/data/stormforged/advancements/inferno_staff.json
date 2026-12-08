@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "stormforged:inferno_staff"
+    },
+    "title": {
+      "translate": "advancement.stormforged.inferno_staff.title"
+    },
+    "description": {
+      "translate": "advancement.stormforged.inferno_staff.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_it": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "stormforged:inferno_staff"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "stormforged:storm_staff"
+}

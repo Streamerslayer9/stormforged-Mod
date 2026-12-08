@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "item": "stormforged:stormsteel_chestplate"
+    },
+    "title": {
+      "translate": "advancement.stormforged.full_set.title"
+    },
+    "description": {
+      "translate": "advancement.stormforged.full_set.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_set": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "stormforged:stormsteel_helmet"
+            ]
+          },
+          {
+            "items": [
+              "stormforged:stormsteel_chestplate"
+            ]
+          },
+          {
+            "items": [
+              "stormforged:stormsteel_leggings"
+            ]
+          },
+          {
+            "items": [
+              "stormforged:stormsteel_boots"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "stormforged:root"
+}

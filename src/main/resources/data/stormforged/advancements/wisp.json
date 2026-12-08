@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "stormforged:storm_wisp_spawn_egg"
+    },
+    "title": {
+      "translate": "advancement.stormforged.wisp.title"
+    },
+    "description": {
+      "translate": "advancement.stormforged.wisp.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "killed_wisp": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "stormforged:storm_wisp"
+        }
+      }
+    }
+  },
+  "parent": "stormforged:root"
+}

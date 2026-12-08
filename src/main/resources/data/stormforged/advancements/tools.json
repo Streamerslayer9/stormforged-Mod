@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "stormforged:stormsteel_pickaxe"
+    },
+    "title": {
+      "translate": "advancement.stormforged.tools.title"
+    },
+    "description": {
+      "translate": "advancement.stormforged.tools.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_it": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "stormforged:stormsteel_pickaxe"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "stormforged:root"
+}

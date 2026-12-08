@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "stormforged:stormsteel_block"
+    }
+  ],
+  "result": {
+    "item": "stormforged:stormsteel_ingot",
+    "count": 9
+  }
+}

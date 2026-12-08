@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ILI",
+    " O ",
+    "OOO"
+  ],
+  "key": {
+    "I": {
+      "item": "stormforged:stormsteel_ingot"
+    },
+    "L": {
+      "item": "minecraft:lightning_rod"
+    },
+    "O": {
+      "item": "minecraft:obsidian"
+    }
+  },
+  "result": {
+    "item": "stormforged:stormheart_altar"
+  }
+}

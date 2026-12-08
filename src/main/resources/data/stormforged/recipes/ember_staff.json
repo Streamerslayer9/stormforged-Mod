@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "IFI",
+    " T ",
+    " T "
+  ],
+  "key": {
+    "I": {
+      "item": "stormforged:stormsteel_ingot"
+    },
+    "F": {
+      "item": "minecraft:fire_charge"
+    },
+    "T": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "stormforged:ember_staff"
+  }
+}

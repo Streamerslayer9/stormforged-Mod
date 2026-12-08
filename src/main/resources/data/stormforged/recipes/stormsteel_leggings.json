@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "SSS",
+    "S S",
+    "S S"
+  ],
+  "key": {
+    "S": {
+      "item": "stormforged:stormsteel_ingot"
+    }
+  },
+  "result": {
+    "item": "stormforged:stormsteel_leggings"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "stormforged:stormheart_altar"
+    },
+    "title": {
+      "translate": "advancement.stormforged.altar.title"
+    },
+    "description": {
+      "translate": "advancement.stormforged.altar.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_it": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "stormforged:stormheart_altar"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "stormforged:root"
+}
